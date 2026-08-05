@@ -16,6 +16,8 @@ import traceback
 import logging
 
 from network_volume import (
+import utils.transport
+import utils.session
     is_network_volume_debug_enabled,
     run_network_volume_diagnostics,
 )
